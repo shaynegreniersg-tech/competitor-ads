@@ -7,9 +7,9 @@
     "empty_state": "No creatives yet, upload coming",
     "notes": "Exclude anything named Cheaper (not Maple Drive). Approval/credit-friendly benefit ads and new iterations must not use “bad credit?” / “Mauvais crédit?” call-outs. Site is public on GitHub Pages. Never use Facebook post IDs for anything operational; Instagram preview URLs are shown only as a View link. Never publish investment, ranking, cost per result or returns on the public page.",
     "how_to_iterate": "Keep the angle, change one variable.",
-    "updated": "2026-12-04T02:08:28-05:00",
+    "updated": "2026-12-07T02:05:37-05:00",
     "creatives": 448,
-    "version": "eb324da46ef0"
+    "version": "bb83a59cf28c"
   },
   "types": {
     "video": [
